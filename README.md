@@ -9,7 +9,7 @@ This project was built as part of the **Nexora Internship Assessment** and devel
 ---
 
 ## 📂 Dataset
-**Source:** [Fashion Products — Kaggle (Bhanupratap Biswas)](https://www.kaggle.com/datasets/bhanupratapbiswas/fashion-products)  
+**Source:** [Fashion Products — Kaggle (Bhanupratap Biswas)](https://www.kaggle.com/datasets/bhanupratapbiswas/fashion-products) 
 **Size:** 1 000 products  
 **Features:** Product Name, Brand, Category, Color, Size, Price, Rating  
 
